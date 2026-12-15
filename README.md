@@ -1,27 +1,30 @@
 # Golden Dawn Golf Resort
 
-A Next.js resort website with a Stay & Play price calculator and a Google Sheets inquiry form.
+A Next.js resort website with a Stay & Play calculator and a Google Sheets inquiry form.
 
-## Local setup
+## Live website
+
+[Open Golden Dawn Golf Resort](https://golden-dawn-three.vercel.app/)
+
+1. Open **Plan your stay**. Enter guest count and stay dates, then check the USD and JPY estimate.
+2. Continue through optional club rentals and contact details. Use fictional details and mark your message **TEST INQUIRY**.
+3. Review and submit. Copy the inquiry reference to find your test record in the spreadsheet.
+
+## Inquiry data
+
+[Open the Google Sheets inquiry workbook](https://docs.google.com/spreadsheets/d/1cVTFkP6i9CPFpI8phbTqPB4QLFsAZa_WnHr48s00Qeo/edit?usp=sharing) with an authorized Google account.
+
+- **Inquiries** stores contact and stay details, special requests, and guest names in column O.
+- **Golf Schedule** and **Rental Clubs** store per-stay preferences. Match records by **Inquiry ID** and **Stay number**.
+
+## Source files and local setup
+
+The project folder includes the Next.js and TypeScript source, CSS, content, images, fonts, tests, and build configuration. Website code is in `src/`, and static assets are in `public/`.
 
 - Use Node.js 22 and the pnpm version in `package.json`.
 - Install dependencies with `pnpm install --frozen-lockfile`.
-- Create the local environment file with `cp -n .env.example .env.local`.
-- Keep the local origin as `http://localhost:3000`. To enable submissions, fill in the Google Sheets settings from `.env.example` and give the service account Editor access to the spreadsheet. Keep credential values in `.env.local`.
+- Create a local environment file with `cp -n .env.example .env.local`. For local submissions, fill in the Google Sheets settings using a test workbook and give its service account Editor access. Keep credentials in `.env.local`.
 - Run `pnpm dev` and open [localhost:3000](http://localhost:3000).
+- For automated checks, run `pnpm lint`, `pnpm typecheck`, and `pnpm build`. Then run `pnpm exec playwright install chromium` and `pnpm test`. The browser tests use a mock spreadsheet.
 
-## Check inquiry data
-
-Open the [inquiry spreadsheet](https://docs.google.com/spreadsheets/d/1cVTFkP6i9CPFpI8phbTqPB4QLFsAZa_WnHr48s00Qeo/edit?usp=sharing) with an authorized Google account.
-
-- **Inquiries** stores contact details, stays and special requests. Guest names are in column O. New inquiries are marked `NEW`.
-- **Golf Schedule** and **Rental Clubs** store each stay's preferences. Match rows by `Inquiry ID` and `Stay number`.
-- USD and JPY estimates are calculated on the website.
-
-## Checks and deployment
-
-- Run `pnpm lint`, `pnpm typecheck` and `pnpm build`.
-- Install Chromium with `pnpm exec playwright install chromium`, then run `pnpm test`. The tests use a mock spreadsheet.
-- Before launch, configure the production origin and server environment, rate-limit `POST /api/inquiries`, and verify a test submission from a private preview.
-
-Website content lives in `src/content/`. The map uses [OpenStreetMap data](https://www.openstreetmap.org/copyright).
+The map uses [OpenStreetMap data](https://www.openstreetmap.org/copyright).
