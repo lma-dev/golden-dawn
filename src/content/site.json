@@ -1,0 +1,19 @@
+{
+  "brand": "Golden Dawn",
+  "name": "Golden Dawn Golf Resort",
+  "japaneseName": "暁ヶ丘ゴルフリゾート",
+  "operator": "Nishiyama Tourism Co., Ltd.",
+  "description": "Wake to sunrise over rolling fairways in Ibaraki. Enjoy an overnight resort stay, 18-hole golf and Japanese dining at Golden Dawn Golf Resort.",
+  "address": "437-1 Kamisaya, Kasumigaura, Ibaraki 315-0065, Japan",
+  "coordinates": "36.162607,140.210414",
+  "skip": "Skip to content",
+  "primaryNavLabel": "Primary",
+  "footerNavLabel": "Footer",
+  "menuLabel": "Menu",
+  "navigation": [
+    { "id": "experience", "label": "Experience" },
+    { "id": "stay-and-play", "label": "Stay & Play" },
+    { "id": "location", "label": "Location" },
+    { "id": "inquire", "label": "Inquire" }
+  ]
+}

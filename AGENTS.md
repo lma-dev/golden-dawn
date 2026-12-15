@@ -1,3 +1,19 @@
+# Golden Dawn — Agent Instructions
+
+## Workflow
+- Read MEMORY.md before work. Read relevant .agents/skills/*/SKILL.md only as needed.
+- Inspect existing code first; reuse components and utilities. Make the smallest coherent change.
+- Plan, implement, test, review, then update MEMORY.md with verified progress and blockers.
+- Ask before changing approved scope, design, pricing, dependencies with major impact, or deploying publicly.
+- Never claim tests, integrations or deployment succeeded without evidence.
+- Communicate in Burmese unless requested otherwise; code and public website copy in English.
+
+## Scope
+Single-page promotional website for Golden Dawn Golf Resort, Ibaraki, Japan. International golf travellers; inquiry, not confirmed booking. Next.js App Router, TypeScript, Tailwind, React Hook Form, Zod, Google Sheets API, pnpm, Vercel. No payment, authentication, admin dashboard, live FX, live room/tee availability or heavy 3D.
+
+## Engineering rules
+Server Components by default; client components only for interaction. Strict types; shared pure pricing and validation functions; server-only secrets. Never trust client totals. Do not log customer PII. Preserve accessibility and performance. Run relevant lint, typecheck, tests and build before declaring completion. Do not overwrite unrelated changes.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

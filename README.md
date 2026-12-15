@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Golden Dawn Golf Resort
 
-## Getting Started
+A Next.js resort website with a Stay & Play price calculator and a Google Sheets inquiry form.
 
-First, run the development server:
+## Local setup
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Use Node.js 22 and the pnpm version in `package.json`.
+- Install dependencies with `pnpm install --frozen-lockfile`.
+- Create the local environment file with `cp -n .env.example .env.local`.
+- Keep the local origin as `http://localhost:3000`. To enable submissions, fill in the Google Sheets settings from `.env.example` and give the service account Editor access to the spreadsheet. Keep credential values in `.env.local`.
+- Run `pnpm dev` and open [localhost:3000](http://localhost:3000).
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Check inquiry data
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open the [inquiry spreadsheet](https://docs.google.com/spreadsheets/d/1cVTFkP6i9CPFpI8phbTqPB4QLFsAZa_WnHr48s00Qeo/edit?usp=sharing) with an authorized Google account.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Inquiries** stores contact details, stays and special requests. Guest names are in column O. New inquiries are marked `NEW`.
+- **Golf Schedule** and **Rental Clubs** store each stay's preferences. Match rows by `Inquiry ID` and `Stay number`.
+- USD and JPY estimates are calculated on the website.
 
-## Learn More
+## Checks and deployment
 
-To learn more about Next.js, take a look at the following resources:
+- Run `pnpm lint`, `pnpm typecheck` and `pnpm build`.
+- Install Chromium with `pnpm exec playwright install chromium`, then run `pnpm test`. The tests use a mock spreadsheet.
+- Before launch, configure the production origin and server environment, rate-limit `POST /api/inquiries`, and verify a test submission from a private preview.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Website content lives in `src/content/`. The map uses [OpenStreetMap data](https://www.openstreetmap.org/copyright).

@@ -1,0 +1,95 @@
+{
+  "hero": {
+    "image": "/assets/Golden Dawn Golf Resort 01.jpeg",
+    "mobileImage": "/assets/Golden Dawn Golf Resort 01 Mobile.webp",
+    "tagline": "Golf. Stay. Escape.",
+    "location": "Ibaraki, Japan",
+    "cta": "Explore Stay & Play"
+  },
+  "experience": {
+    "heading": "The Experience",
+    "items": [
+      {
+        "id": "golf",
+        "title": "Golf",
+        "description": "An 18-hole course framed by trees and rolling fairways.",
+        "alt": "A curving fairway through the trees at Golden Dawn",
+        "image": "/assets/Golden Dawn Golf Resort 03.jpeg"
+      },
+      {
+        "id": "stay",
+        "title": "Stay",
+        "description": "Stay on the course in a room overlooking the grounds.",
+        "alt": "A twin hotel room with a sitting area and a view of the grounds",
+        "image": "/assets/Golden Dawn Golf Resort 09.jpeg"
+      },
+      {
+        "id": "dine",
+        "title": "Dine",
+        "description": "Sit down to a meal at the resort restaurant.",
+        "alt": "A spread of plated dishes at the resort restaurant",
+        "image": "/assets/Golden Dawn Golf Resort 10.jpeg"
+      },
+      {
+        "id": "unwind",
+        "title": "Unwind",
+        "description": "Take a quiet pause in the resort lounge. Ask about Japanese spa availability when you inquire.",
+        "alt": "Armchairs and warm lighting in the resort lounge",
+        "image": "/assets/Golden Dawn Golf Resort 05.jpeg"
+      },
+      {
+        "id": "golf-aerial",
+        "title": "Golf",
+        "description": "See the course from above, with fairways winding past water.",
+        "alt": "An aerial view of the fairways and ponds in late-afternoon light",
+        "image": "/assets/Golden Dawn Golf Resort 02.jpeg"
+      },
+      {
+        "id": "stay-exterior",
+        "title": "Stay",
+        "description": "A view of the resort buildings from across the water.",
+        "alt": "The low resort building and its reflection in the pond",
+        "image": "/assets/Golden Dawn Golf Resort 07.jpeg"
+      },
+      {
+        "id": "unwind-interior",
+        "title": "Unwind",
+        "description": "A look inside the resort and its light-filled interiors.",
+        "alt": "A bright resort interior with tall windows and seating",
+        "image": "/assets/Golden Dawn Golf Resort 06.jpeg"
+      }
+    ],
+    "controls": {
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "choose": "Show photo",
+      "view": "Bring photo to center",
+      "advance": "Advance gallery"
+    }
+  },
+  "location": {
+    "town": "Kasumigaura,",
+    "prefecture": "Ibaraki",
+    "shuttle": "Pick-up from Ishioka Station and drop-off at the station are included once per stay.",
+    "railHeading": "Arriving by Shinkansen?",
+    "railConnection": "For trains that stop at Ueno, change there to the JR Jōban Line for Ishioka.",
+    "shuttleConfirmation": "Share your planned arrival time so the resort can confirm your shuttle.",
+    "directions": "Get directions",
+    "mapTitle": "Roads and railway between Golden Dawn Golf Resort and Ishioka Station",
+    "mapImage": "/assets/Kasumigaura Area Map.webp",
+    "mapCredit": "© OpenStreetMap contributors",
+    "stationName": "Ishioka Station",
+    "stationCoordinates": "36.1910839,140.2800498",
+    "mapBounds": {
+      "south": 36.139,
+      "north": 36.216,
+      "west": 140.174,
+      "east": 140.34
+    }
+  },
+  "closing": {
+    "heading": "Your golden escape awaits.",
+    "image": "/assets/Golden Dawn Golf Resort 04.jpeg",
+    "cta": "Request Your Stay"
+  }
+}

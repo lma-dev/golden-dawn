@@ -1,0 +1,27 @@
+{
+  "title": "Stay & Play",
+  "usd": 400,
+  "jpy": 64500,
+  "from": "From",
+  "unit": "Per person, per night",
+  "description": "An overnight stay in the Ibaraki countryside, with 18-hole golf and Japanese dining.",
+  "cta": "Plan Your Stay",
+  "heading": "How your stay flows",
+  "repeat": "Every night · per guest",
+  "once": "Once per stay",
+  "transferLabel": "Ishioka Station transfers",
+  "pickup": { "title": "Pick-up", "description": "From Ishioka Station" },
+  "dropoff": { "title": "Drop-off", "description": "Back to Ishioka Station" },
+  "inclusions": [
+    { "id": "dinner", "label": "Dinner" },
+    { "id": "hotel", "label": "Hotel stay" },
+    { "id": "breakfast", "label": "Breakfast" },
+    { "id": "golf", "label": "18-hole golf" },
+    { "id": "lunch", "label": "Lunch" }
+  ],
+  "examples": [
+    { "guests": 1, "nights": 1 },
+    { "guests": 2, "nights": 1 },
+    { "guests": 2, "nights": 2 }
+  ]
+}
